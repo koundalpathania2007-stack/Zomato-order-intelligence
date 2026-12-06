@@ -1,0 +1,7 @@
+{
+  "chosen_model": "LR_Default",
+  "threshold": 0.13,
+  "oof_cost_inr_per_1000": 5693.98,
+  "cost_fn_inr": 120.0,
+  "cost_fp_inr": 15.0
+}
