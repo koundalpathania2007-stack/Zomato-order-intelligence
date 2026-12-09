@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 .env
 logs/
+chroma_store/
+logs/predictions.jsonl

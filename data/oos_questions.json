@@ -1,0 +1,34 @@
+[
+  {
+    "question": "Do you deliver food to London or New York?",
+    "domain": "near-domain"
+  },
+  {
+    "question": "Can I book a table for 10 people at a restaurant through this policy?",
+    "domain": "near-domain"
+  },
+  {
+    "question": "What is the salary of a Zomato delivery partner per month?",
+    "domain": "near-domain"
+  },
+  {
+    "question": "How many calories are in a medium Margherita pizza?",
+    "domain": "near-domain"
+  },
+  {
+    "question": "What is the capital of France?",
+    "domain": "far-domain"
+  },
+  {
+    "question": "Who won the FIFA World Cup in 2022?",
+    "domain": "far-domain"
+  },
+  {
+    "question": "How do I solve a quadratic equation in Python?",
+    "domain": "far-domain"
+  },
+  {
+    "question": "What is the boiling point of water at sea level?",
+    "domain": "far-domain"
+  }
+]
