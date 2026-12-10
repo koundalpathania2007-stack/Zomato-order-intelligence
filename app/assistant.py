@@ -19,7 +19,7 @@ EMBED_MODEL_NAME = "all-MiniLM-L6-v2"
 CROSS_ENCODER_NAME = "cross-encoder/ms-marco-MiniLM-L-6-v2"
 
 REFUSAL_TEXT = "I don't have information about that. Please contact support."
-DEFAULT_SIM_THRESHOLD = 0.35
+DEFAULT_SIM_THRESHOLD = 0.25
 
 ALLOWED_CATEGORIES = [
     "delivery_delay",

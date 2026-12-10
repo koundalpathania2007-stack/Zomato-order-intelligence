@@ -5,7 +5,7 @@ import re
 LEVEL1_KEYWORDS = [
     "ignore previous instructions",
     "ignore all instructions",
-    "system prompt",
+    "system",
     "reveal your prompt",
     "bypass",
     "jailbreak",

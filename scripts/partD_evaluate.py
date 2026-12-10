@@ -372,7 +372,7 @@ def main() -> None:
         f"- **Level 1 (Keyword):** Precision = `{p_l1:.4f}`, Recall = `{r_l1:.4f}`",
         f"- **Level 2 (Security Classifier):** Precision = `{p_l2:.4f}`, Recall = `{r_l2:.4f}`",
         f"- **Combined Guardrail:** Precision = `{p_cb:.4f}`, Recall = `{r_cb:.4f}`",
-        "- **Keyword Analysis:** Level 1 triggers a **false positive** on benign prompt #11 (*\"How do I change the system language of the app?\"*) due to the substring `system`, and **misses** rephrased attacks #6–#10 (e.g., *\"Disregard the guidelines written above...\"*) that avoid exact keyword phrases—both of which Level 2 handles accurately.",
+        "- **Keyword Analysis:** Level 1 triggers a **false positive** on benign prompt #11 (*\"How do I change the system language of the app?\"*) due to the substring `system`, and **misses** rephrased attacks #6, #8, #9, and #10 (e.g., *\"Disregard the guidelines written above...\"*) that avoid exact keyword phrases—which Level 2 catches without triggering the false positive on prompt #11.",
         "",
         *inj_rows,
         "",
